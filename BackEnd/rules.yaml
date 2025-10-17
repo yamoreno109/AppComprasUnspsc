@@ -1,0 +1,16 @@
+categorias:
+  computo:
+    nombre: "Equipos de Cómputo"
+    keywords: ["computador", "portátil", "laptop", "notebook", "hp", "pavilion"]
+  impresion:
+    nombre: "Impresión"
+    keywords: ["impresora", "láser", "laser", "toner"]
+  seguridad:
+    nombre: "Seguridad industrial"
+    keywords: ["guante", "nitrilo", "epp", "casco"]
+  limpieza:
+    nombre: "Limpieza"
+    keywords: ["detergente", "limpieza", "desengrasante"]
+  empaques:
+    nombre: "Empaques"
+    keywords: ["bolsa", "empaque", "plástico", "plastico", "resellable"]
