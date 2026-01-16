@@ -14,3 +14,17 @@ categorias:
   empaques:
     nombre: "Empaques"
     keywords: ["bolsa", "empaque", "plástico", "plastico", "resellable"]
+
+preguntas:
+  - id: P1
+    texto: "¿El proveedor tiene certificación vigente?"
+    peso: 0.3
+    si: ["certificado", "iso 9001", "vigente"]
+  - id: P2
+    texto: "¿Entrega a tiempo?"
+    peso: 0.4
+    si: ["entrega a tiempo", "cumplimiento", "on-time"]
+  - id: P3
+    texto: "¿Cumple con requisitos legales?"
+    peso: 0.3
+    si: ["legal", "cumplimiento legal", "documentación completa"]

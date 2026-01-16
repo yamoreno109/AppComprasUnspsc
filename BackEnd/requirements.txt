@@ -5,3 +5,6 @@ pandas==2.2.2
 scikit-learn==1.5.2
 openpyxl==3.1.5
 pyyaml==6.0.2
+flask
+torch
+sentence-transformers
