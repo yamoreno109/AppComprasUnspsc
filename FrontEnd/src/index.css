@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base & foreground */
+    /* Fondo claro derivado de la paleta fría (tinte muy claro del 421C) */
+    --background: 210 10% 98%;
+    --foreground: 210 15% 12%;
+
+    /* Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 12%;
+
+    /* === PALETA (PANTONE → HSL) ===
+       7545C  #425363  → hsl(209 20% 32%)
+       7544C  #768591  → hsl(207 11% 52%)
+       7543C  #98A3AD  → hsl(209 11% 64%)
+       421C   #B2B3B2  → hsl(120 1% 70%) ≈ gris neutro
+    */
+
+    /* Brand / Action */
+    --primary: 209 20% 32%;          /* PANTONE 7545C */
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 209 20% 48%;     /* 7545C aclarado para efectos */
+
+    /* Secondary (UI neutrals medios) */
+    --secondary: 209 11% 64%;        /* PANTONE 7543C */
+    --secondary-foreground: 210 20% 15%;
+
+    /* Muted (chips, tags, fills suaves) */
+    --muted: 210 12% 94%;
+    --muted-foreground: 207 11% 52%; /* PANTONE 7544C como texto suave */
+
+    /* Accent (estado positivo / énfasis sutil dentro de la paleta) */
+    --accent: 207 11% 52%;           /* PANTONE 7544C */
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 207 11% 62%;
+
+    /* Destructive (se mantiene rojo accesible) */
+    --destructive: 0 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Strokes / Focus */
+    --border: 210 12% 88%;           /* borde suave derivado de 421C */
+    --input: 210 12% 88%;
+    --ring: 209 20% 32%;
+
+    --radius: 0.75rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-glow)));
+    --gradient-background: linear-gradient(180deg, hsl(var(--background)), hsl(210 10% 95%));
+    
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.12);
+    --shadow-card: 0 4px 12px -2px hsl(var(--primary) / 0.10);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.35);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    /* Sidebar tokens (neutrales con la misma paleta) */
+    --sidebar-background: 210 10% 98%;
+    --sidebar-foreground: 210 15% 20%;
+    --sidebar-primary: 209 20% 32%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 12% 94%;
+    --sidebar-accent-foreground: 210 15% 20%;
+    --sidebar-border: 210 12% 88%;
+    --sidebar-ring: 209 20% 32%;
+  }
+
+  .dark {
+    /* Fondo oscuro basado en 7545C */
+    --background: 210 20% 10%;
+    --foreground: 210 20% 96%;
+
+    --card: 210 20% 12%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 210 20% 12%;
+    --popover-foreground: 210 20% 96%;
+
+    /* Invierte jerarquía manteniendo la marca */
+    --primary: 210 20% 90%;
+    --primary-foreground: 210 20% 12%;
+    --primary-glow: 210 20% 75%;
+
+    --secondary: 207 11% 40%;        /* 7544C oscurecido */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 10% 18%;
+    --muted-foreground: 209 11% 70%;
+
+    --accent: 209 11% 55%;           /* 7543C ajustado para contraste */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 12% 24%;
+    --input: 210 12% 24%;
+    --ring: 210 20% 75%;
+
+    --sidebar-background: 210 20% 8%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 210 20% 90%;
+    --sidebar-primary-foreground: 210 20% 12%;
+    --sidebar-accent: 210 10% 14%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 210 10% 14%;
+    --sidebar-ring: 210 20% 75%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
